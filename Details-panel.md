@@ -5,7 +5,7 @@
 Tooltips give an action's important information; the Details panel gives its full description.
 
 - **Turn it on** in the [Layout panel](Layout-panel): **Details panel**, **Shown**.
-- **Rest the pointer** on a tile (or tab to it) for a moment, and the panel shows its name and description. The last one stays while you move the pointer, so you can scroll a long text and follow its links.
+- **Rest the pointer** on a tile (or tab to it) for a moment, and the panel shows its name and description. The last one stays while you move the pointer, so you can scroll a long text and follow its links. The panel grows to fit the description, up to a set height; a longer one scrolls.
 - **Section titles** have descriptions too: a spell list's title shows the list's notes, and a magic item's title shows the item's notes. A **Spell Mastery** button shows the skill's description.
 - **Move it** by its grip; its place is saved. **Reset position** puts it back near the top of the screen, left of the sidebar.
 - **Turn it off** with its close button or with **Hidden** in the Layout panel.
