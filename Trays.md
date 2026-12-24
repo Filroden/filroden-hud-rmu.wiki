@@ -10,6 +10,8 @@ Click **Attacks**, **Skills**, **Spells**, **Items** or **Misc** on the HUD to o
 
 **Columns:** trays show one, two or three columns of tiles, set in the [Layout panel](Layout-panel). With one column, tiles also show their detail line.
 
+When the HUD is in a window, one tray is always open and fills the space there is: see [The HUD in a window](The-HUD-in-a-window).
+
 ## Attacks
 
 Melee, ranged, natural and shield attacks, in their own sections. Each tile shows the total OB; its tooltip gives the skill, table, handedness, size, reach or range, fumble range, ranks, item bonus and total.

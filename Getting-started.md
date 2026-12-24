@@ -4,7 +4,7 @@
 
 - **Select a Character or Creature token** you own and the HUD shows it.
 - **Players:** with nothing selected, the HUD shows your assigned character (if its token is on the scene).
-- With two or more tokens selected, or none you own, the HUD hides. A GM sees the HUD for any token they select.
+- With two or more tokens selected, or none you own, the HUD hides (in a window, it stays open and asks you to select one). A GM sees the HUD for any token they select.
 
 ![The HUD along the bottom of the screen with the Spells tray open](screenshots/hero-horizontal.png)
 
@@ -23,6 +23,8 @@ From the grip at one end to the controls at the other:
 ![The HUD down the left of the screen with the Details panel open](screenshots/hero-vertical-details.png)
 
 ## Where it sits
+
+This is the HUD on the map. It can have a window instead: see [The HUD in a window](The-HUD-in-a-window).
 
 - A horizontal HUD sits above the hotbar at first; a vertical one down the side of the screen. Choose either, and left, centre or right, in the [Layout panel](Layout-panel).
 - The aligned edge stays put and trays open towards the middle of the screen.

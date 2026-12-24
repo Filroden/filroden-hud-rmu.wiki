@@ -10,6 +10,7 @@ Tooltips give an action's important information; the Details panel gives its ful
 - **Move it** by its grip; its place is saved. **Reset position** puts it back near the top of the screen, left of the sidebar.
 - **Turn it off** with its close button or with **Hidden** in the Layout panel.
 - It follows the HUD's scale, theme and colour, and hides with the HUD.
+- When the HUD is in a window, the details have their own area inside it (see [The HUD in a window](The-HUD-in-a-window)).
 
 ## Where the text comes from
 

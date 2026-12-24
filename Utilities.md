@@ -8,7 +8,7 @@ Rest the pointer on a button for its module's name and what it does.
 
 | Module | A click |
 | :--- | :--- |
-| **Visage** | Opens Visage's Selector beside the HUD (Visage 5.15 or later), or its Local Library (older versions), for the token. Players see it when Visage lets them change the token. |
+| **Visage** | Opens Visage's Selector beside the HUD (Visage 5.15 or later), or its Local Library (older versions), for the token. When the HUD's window is detached, the Selector opens in the main Foundry window. Players see it when Visage lets them change the token. |
 | **Movement Range Finder for RMU** | Shows or hides the movement overlay (lit while on) |
 | **Combat Zones for RMU** | Shows or hides combat zones (lit while on) |
 | **Complementary Skills Calculator for RMU** | Opens the calculator for the selected tokens, or this one (GM only) |
